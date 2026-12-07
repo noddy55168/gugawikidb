@@ -6,8 +6,7 @@
 
 ## 網站連結
 
-- [Guga資料站](https://noddy55168.github.io/gugawikidb/)
-- [幹員詳情範例](https://noddy55168.github.io/gugawikidb/#/operators/4)
+- [Guga資料站(gitlab版上傳)](https://noddy55168.gitlab.io/gugawikidb_backup/)
 
 ## 設計思路與實現
 
